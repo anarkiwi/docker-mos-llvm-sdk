@@ -2,8 +2,8 @@
 
 # Pinned upstream release, updated by .github/workflows/upstream-bump.yml.
 # The image release version is derived from LLVM_MOS_VERSION.
-ARG LLVM_MOS_VERSION=v23.4.0
-ARG LLVM_MOS_SHA256=0b1dbc8a2b15db88a1a400a687ea24cf1a38548c5ba9fdd61a473e4580ba00c1
+ARG LLVM_MOS_VERSION=v23.5.0
+ARG LLVM_MOS_SHA256=f007595758e421a73fe605c1e7783e9e0597f3e28ef2e722d17c82cef76de0f6
 
 FROM debian:trixie-slim AS fetch
 ARG LLVM_MOS_VERSION
